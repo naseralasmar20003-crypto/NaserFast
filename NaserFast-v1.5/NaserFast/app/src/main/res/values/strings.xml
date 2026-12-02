@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ناصر سريع</string>
+    <string name="service_desc">يقرأ الشاشة ويقبل الطلبات تلقائياً ويعلّق صوتياً.</string>
+</resources>
